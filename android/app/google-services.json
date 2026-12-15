@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "405353279047",
+    "project_id": "queue-tracker-app-682cd",
+    "storage_bucket": "queue-tracker-app-682cd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:405353279047:android:288f8cecc06cf5842c8b62",
+        "android_client_info": {
+          "package_name": "com.example.queue_tracker_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0A0CNveq7i05XLWFR5RTXwNNCnmLflHw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
